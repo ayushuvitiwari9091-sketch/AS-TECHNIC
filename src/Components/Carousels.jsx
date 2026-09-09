@@ -5,9 +5,9 @@ import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
 
-import Slider1 from '../Images/Salider1.png'
-import Slider2 from '../Images/Salider2.png'
-import Slider3 from '../Images/Salider3.png'
+import Slider1 from '../Images/Salider1.jpeg'
+import Slider2 from '../Images/Salider2.jpeg'
+import Slider3 from '../Images/Salider3.jpeg'
 
 import { Autoplay, Pagination, Navigation } from 'swiper/modules';
 

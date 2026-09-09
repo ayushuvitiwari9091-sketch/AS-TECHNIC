@@ -1,20 +1,21 @@
 import React from 'react'
 import Navbarlogo from '../Images/logo_header.png'
 import { FaChevronRight } from "react-icons/fa";
+import { NavLink } from 'react-router-dom';
 
 const Navbar = () => {
   return (
     <>
-    <div className='h-20 w-full shadow-[0_4px_15px_rgba(0,0,0,0.2)] flex items-center justify-around px-5 max-[640px]:h-30 fixed top-10 left-0 z-100 bg-white'>
+    <div className='h-20 w-full shadow-[0_4px_15px_rgba(0,0,0,0.2)] flex items-center justify-around px-5 max-[640px]:h-30 fixed top-10 left-0 z-100 bg-white max-[640px]:top-6'>
 
         <img src={Navbarlogo} alt="" className='h-15 max-[640px]:h-10 max-[640px]:mt-[-30px]' />
 
         <div>
             <ul className=' w-[450px] flex justify-around items-center text-[18px] font-semibold max-[640px]:absolute max-[640px]:top-20 max-[400px]:left-1 max-[640px]:left-6 max-[640px]:w-85 cursor-pointer '>
-                <li>Home</li>
-                <li>About</li>
-                <li>Books</li>
-                <li>Courses</li>
+                <NavLink to="/">Home</NavLink>
+                <NavLink to="/about">About</NavLink>
+                <NavLink to="/book">Books</NavLink>
+                <NavLink to="/courses">Courses</NavLink>
             </ul>
         </div>
 
