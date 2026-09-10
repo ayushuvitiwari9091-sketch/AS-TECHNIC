@@ -4,6 +4,22 @@ import { FaChevronRight } from "react-icons/fa";
 import { NavLink } from 'react-router-dom';
 
 const Navbar = () => {
+
+  const Loginpage =()=>{
+    let overlay = document.querySelector('.loginpage')
+    let login = document.querySelector('.loginform')
+
+    overlay.classList.remove('hidden');
+
+    login.classList.remove('translate-y-0')
+    login.classList.add('translate-y-full')
+
+    setTimeout(()=>{
+      login.classList.add('translate-y-0')
+      login.classList.remove('translate-y-full')
+    },0)
+
+  };
   return (
     <>
     <div className='h-20 w-full shadow-[0_4px_15px_rgba(0,0,0,0.2)] flex items-center justify-around px-5 max-[640px]:h-30 fixed top-10 left-0 z-100 bg-white max-[640px]:top-6'>
@@ -20,7 +36,7 @@ const Navbar = () => {
         </div>
 
 
-        <button className='flex items-center text-[18px] gap-2 bg-black text-white px-5 py-2 rounded-[6px] max-[640px]:px-4 max-[640px]:py-2 max-[640px]:mt-[-30px]  cursor-pointer'>Login<FaChevronRight /></button>
+        <button className='flex items-center text-[18px] gap-2 bg-black text-white px-5 py-2 rounded-[6px] max-[640px]:px-4 max-[640px]:py-2 max-[640px]:mt-[-30px]  cursor-pointer' onClick={Loginpage}>Login<FaChevronRight /></button>
 
 
     </div>

@@ -18,6 +18,7 @@ import FeedBackCard from '../Components/FeedBackCard';
 import Rimg from '../Images/rimg.png'
 import Himg from '../Images/himg.png'
 import Footer from '../Components/Footer';
+import Login from './Login'
 
 const Home = () => {
 
@@ -157,7 +158,9 @@ const Home = () => {
 
         <Carousels />
 
-        <div className='h-30 w-[70%] flex items-center justify-center rounded-[4px] px-4 gap-15 shadow-[0_0_20px_rgba(0,0,0,0.2)] absolute top-140 left-57 z-5 bg-white  max-[1000px]:left-24 max-[850px]:grid grid-cols-2 max-[850px]:h-80 max-[850px]:gap-2 max-[640px]:top-40 max-[850px]:w-full max-[850px]:left-0'>
+        <Login/>
+
+        <div className='h-30 w-[70%] flex items-center justify-center rounded-[4px] px-4 gap-15 shadow-[0_0_20px_rgba(0,0,0,0.2)] absolute top-140 left-57 z-5 bg-white  max-[1000px]:left-24 max-[850px]:grid grid-cols-2 max-[850px]:h-55 max-[850px]:gap-2 max-[640px]:top-40 max-[850px]:w-full max-[850px]:left-0'>
 
           <div className='relative h-25 flex-1 flex bg-[#F3F6F8] rounded-[8px] group'>
             <div className='h-full w-4/12 rounded-l-[8px] flex items-center justify-center'><img src={A} alt="" /></div>
